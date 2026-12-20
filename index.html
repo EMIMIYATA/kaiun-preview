@@ -3,7 +3,7 @@
 <style id="kai-menu-icon-style">.bigrow .big{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;min-height:66px}.kai-menu-icon{width:24px;height:24px;flex:none;pointer-events:none}.bigrow .big.alt .kai-menu-icon{color:#96753a}.bigrow .big.bad .kai-menu-icon{color:inherit}.bigrow.tools .big{min-height:68px}@media(max-width:360px){.kai-menu-icon{width:21px;height:21px}.bigrow .big{gap:4px}}</style>
 <style>.fuji-cover{width:100%!important;height:auto!important;aspect-ratio:880/789!important;object-fit:contain!important;max-height:none!important;display:block}</style></head><body>
 <script>if(location.hostname !== "kaiun-preview.emikurekura.workers.dev"){document.addEventListener("DOMContentLoaded",()=>{document.body.replaceChildren(document.createTextNode("検証専用ファイルです。本番では使用できません。"));});}</script>
-<div style="background:#765b30;color:white;text-align:center;padding:8px;font-size:13px">検証専用 V25・認証／決済なし・本番反映禁止</div>
+<div style="background:#765b30;color:white;text-align:center;padding:8px;font-size:13px">検証専用 V27・認証／決済なし・本番反映禁止</div>
 
 <title>THE開運</title>
 <link rel="icon" type="image/png" href="icon-192.png">
@@ -295,6 +295,41 @@ body{margin:0;background-image:none;padding:16px 14px 40px;line-height:1.8}
 .slotbar{padding:8px 0;gap:6px}.slotbar button{border-radius:10px;min-height:48px;padding:6px 10px}.tlist{border-radius:14px;background:#f5f1e8;padding:12px}.trow{padding:8px 0;border-bottom:1px solid #e7ddca}.tt.nowc{outline:2px solid #b39a60;outline-offset:1px}
 .cal{border-radius:18px;background:#fffefa;padding:12px}.calg{gap:4px}.calg button.cd{border-radius:9px;min-height:62px}.calg button.cd.has{background:#304b40}.calg button.cd.has2{background:#e7ddca;color:#403c32}.calg button.cd.today{border:2px solid #b39a60}.cal h3 button{border-radius:50%}
 .daily-cards{background:#fffefa;border:1px solid #e7ddca;border-radius:18px;padding:16px}.daily-cards h2{color:#806638}.daily-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px}.daily-card{border:1px solid #e7ddca;background:#f8f5ed;border-radius:12px;padding:12px;min-width:0}.daily-card svg{width:23px;height:23px;color:#806638;display:block;margin-bottom:6px}.daily-card b{font-size:14px}.daily-card p{font-size:12px;line-height:1.65;margin-top:4px}.daily-note{font-size:11px;color:#6e6354;margin-top:10px}.hero{background:linear-gradient(145deg,#fffefa,#e7ddca);border-radius:18px}.hero .hh{color:#806638}
+
+/* Preview V26: shrine spot */
+.kai-spot{overflow:hidden;border:1px solid #e7ddca;border-radius:18px;background:#fffefa;color:#403c32}
+.kai-spot-photo{position:relative;background:#304b40}
+.kai-spot-photo img{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover}
+.kai-spot-photo span{position:absolute;right:10px;bottom:10px;border-radius:30px;background:#1f332b;color:#fffefa;padding:3px 8px;font-size:10px;letter-spacing:.08em}
+.kai-spot-copy{padding:15px 18px 18px}
+.kai-spot-label{display:flex;align-items:center;gap:7px;color:#806638}
+.kai-spot-label svg{width:20px;height:20px;flex:none}
+.kai-spot-label h2{margin:0;font-size:13px;letter-spacing:.12em;font-weight:650}
+.kai-spot-lead{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:clamp(21px,5.4vw,27px);font-weight:600;letter-spacing:.06em;line-height:1.35;margin:8px 0 5px}
+.kai-spot-detail{font-size:13px;line-height:1.75;color:#5f584a;margin:0}
+
+.kai-catalog{margin-top:15px;border-top:1px solid #e7ddca;padding-top:12px}
+.kai-catalog>summary{cursor:pointer;color:#2e4a3d;font-weight:700;padding:5px 0 8px}
+.kai-catalog>summary span,.kai-result-dir{background:#eaf0e8;color:#2e4a3d;border-radius:16px;padding:4px 8px;font-size:12px;white-space:nowrap}
+.kai-home-setup{background:#f7f3e9;border:1px solid #e7ddca;border-radius:12px;margin:10px 0 14px;padding:10px 12px}
+.kai-home-setup summary{cursor:pointer;font-size:13px;font-weight:650;color:#544225;padding:5px 0}
+.kai-note{font-size:12px;color:#655d50;line-height:1.55;margin:8px 0}
+.kai-count{font-size:13px;font-weight:700;margin:10px 0}
+.kai-catalog-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin:8px 0}
+.kai-catalog-grid label{display:grid;gap:4px;font-size:12px;font-weight:650;min-width:0}
+.kai-catalog-grid select,.kai-catalog-grid input{appearance:auto;font-size:16px;width:100%;box-sizing:border-box;min-width:0;min-height:44px;padding:7px;border:1px solid #b8ad97;background:#fffefa;color:#403c32;border-radius:7px}
+.kai-catalog button{background:#2e4a3d;color:#fffefa;min-height:44px;padding:7px 10px;border-radius:8px;font-size:13px;border:1px solid #2e4a3d}
+.kai-catalog #kai-home-clear{background:none;color:#5e4c2d;border-color:transparent;margin-top:4px}
+.kai-catalog button[hidden]{display:none}
+.kai-check{display:flex;align-items:center;gap:6px;font-size:13px;min-height:34px}
+.kai-check input{width:18px;height:18px;accent-color:#2e4a3d}
+.kai-results{display:grid;gap:7px;list-style:none;padding:0;margin:0 0 10px}
+.kai-result{padding:10px;background:#f8f5ee;border:1px solid #e7ddca;border-radius:9px;min-width:0}
+.kai-result-head{display:flex;align-items:center;gap:6px;justify-content:space-between;flex-wrap:wrap}
+.kai-result-head small,.kai-result-head strong{display:block}
+.kai-result-head small{font-size:11px;color:#655d50}.kai-result-head strong{font-size:15px;overflow-wrap:anywhere}
+.kai-result-time{font-size:12px;color:#2e4a3d;font-weight:650;margin:4px 0}
+.kai-result a,.kai-note a{color:#5b4827;text-decoration:underline;font-size:12px}
 </style>
 
 <div class="wrap">
@@ -307,6 +342,50 @@ body{margin:0;background-image:none;padding:16px 14px 40px;line-height:1.8}
 
   <div id="gate"></div>
   <div id="hero" aria-live="polite"></div>
+  <section class="kai-spot" aria-labelledby="kai-spot-title">
+    <div class="kai-spot-photo">
+      <img src="shrine-kaiun-v26.webp" alt="木漏れ日の差す杉林にたたずむ鳥居と神社" width="1200" height="630" loading="lazy" decoding="async">
+      <span aria-hidden="true">イメージ</span>
+    </div>
+    <div class="kai-spot-copy">
+      <div class="kai-spot-label">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5c4 1.1 14 1.1 18 0M5 9h14M8 6.5V21m8-14.5V21M5 13h14M12 9v4"/></svg>
+        <h2 id="kai-spot-title">開運スポット</h2>
+      </div>
+      <p class="kai-spot-lead">木漏れ日の神社へ。</p>
+      <p class="kai-spot-detail">全国47都道府県の神社100か所から、自宅を起点に行き先を探せます。</p>
+      <details id="kai-catalog" class="kai-catalog">
+        <summary>全国の神社を探す <span>100か所</span></summary>
+        <p id="kai-home-state" class="kai-note"></p>
+        <details class="kai-home-setup">
+          <summary>自宅を登録・変更する</summary>
+          <p class="kai-note">登録した位置はこのブラウザにだけ保存されます。この検索から自宅の位置は送信しません。</p>
+          <button type="button" id="kai-home-current">いま自宅にいる：現在地を登録</button>
+          <form id="kai-home-form">
+            <p class="kai-note">離れた場所から登録するときは、地図のピンの緯度・経度を入力してください。</p>
+            <div class="kai-catalog-grid">
+              <label>緯度<input id="kai-lat" type="number" inputmode="decimal" min="-89.9999" max="89.9999" step="any" placeholder="例：35.6812" required></label>
+              <label>経度<input id="kai-lng" type="number" inputmode="decimal" min="-180" max="180" step="any" placeholder="例：139.7671" required></label>
+            </div>
+            <button type="submit">この位置を自宅にする</button>
+          </form>
+          <button type="button" id="kai-home-clear">自宅の登録を消す</button>
+          <p class="kai-note" id="kai-home-message" role="status"></p>
+        </details>
+        <div class="kai-catalog-grid">
+          <label>都道府県<select id="kai-pref"><option value="">全国</option></select></label>
+          <label>神社・地域の名前<input id="kai-search" type="search" placeholder="例：明治神宮"></label>
+        </div>
+        <label class="kai-check"><input id="kai-fortune-only" type="checkbox" disabled> 今日これからの吉・大吉の方角だけ</label>
+        <p id="kai-fortune-help" class="kai-note"></p>
+        <p id="kai-result-count" role="status" class="kai-count">神社一覧を読み込んでいます…</p>
+        <ul id="kai-results" class="kai-results"></ul>
+        <button id="kai-more" type="button" hidden>さらに10件表示</button>
+        <p class="kai-note">方角は真北基準。距離は目安の直線距離です。地図表示の地点は施設の代表位置で、入口とは異なる場合があります。</p>
+        <p class="kai-note">名称・座標：<a href="https://doi.org/10.20676/00000456" target="_blank" rel="noopener noreferrer">『日本歴史地名大系』施設・地点項目データセット（CODH作成）</a>（<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>）。100件を抽出し、一部の表示名を変更。</p>
+      </details>
+    </div>
+  </section>
 <section class="daily-cards"><h2>今日の開運アドバイス</h2><div class="daily-grid"><div class="daily-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18v13H3z M8 7V4h8v3 M3 12h18"/></svg><b>仕事運</b><p>今日の予定を整理し、優先順位を決める。</p></div><div class="daily-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18v14H3z M3 10h18 M15 15h3"/></svg><b>金運</b><p>買い物の前に、必要なものを見直す。</p></div><div class="daily-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 20 4 12C-1 5 8 1 12 8c4-7 13-3 8 4z"/></svg><b>恋愛運</b><p>身近な人に感謝の言葉を伝える。</p></div><div class="daily-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h5l3-7 3 14 3-7h4"/></svg><b>健康運</b><p>無理のない範囲で休息を取る。</p></div></div><p class="daily-note">日々の暮らしのヒントです。個別の占い結果は既存の四柱推命・目的別方位をご覧ください。</p></section>
   <div id="guideBox"></div>
   <div class="bigrow"><button type="button" class="big" id="todayBtn"><svg class="kai-menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg>今日の大吉</button><button type="button" class="big alt" id="tmrBtn"><svg class="kai-menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 17h18M5 13h14M8 13a4 4 0 0 1 8 0M12 3v3M4 7l2 2m12 0 2-2"/></svg>明日の大吉</button><button type="button" class="big bad" id="badBtn"><svg class="kai-menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 2 21h20L12 3Z M12 9v5m0 3v1"/></svg>凶方位</button></div>
@@ -1501,7 +1580,7 @@ function facingUpdate(){
 const MAPW = 300;
 let HOME = null, DESTS = [], MAPZ = 12, MAPRES = [], MAPMSG = '';
 try { HOME = JSON.parse(localStorage.getItem('qm-home') || 'null'); DESTS = JSON.parse(localStorage.getItem('qm-dests') || '[]') || []; MAPZ = +localStorage.getItem('qm-mapz') || 12; } catch (err) {}
-function mapSave(){ try { localStorage.setItem('qm-home', JSON.stringify(HOME)); localStorage.setItem('qm-dests', JSON.stringify(DESTS)); localStorage.setItem('qm-mapz', String(MAPZ)); } catch (err) {} }
+function mapSave(){ try { localStorage.setItem('qm-home', JSON.stringify(HOME)); localStorage.setItem('qm-dests', JSON.stringify(DESTS)); localStorage.setItem('qm-mapz', String(MAPZ)); } catch (err) {} window.dispatchEvent(new Event('kai-home-changed')); }
 function escH(s){ return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
 function bearing(a, b){
   const r = Math.PI / 180, dl = (b.lng - a.lng) * r, p1 = a.lat * r, p2 = b.lat * r;
@@ -2897,4 +2976,5 @@ $('consultBox').addEventListener('click', ev => { if (ev.target.closest('#cGo'))
 }
 </script>
 
+<script src="kaiun-spots-v27.js" defer></script>
 </body></html>
