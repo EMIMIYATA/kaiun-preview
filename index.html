@@ -1,5 +1,9 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"></head><body>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style id="kai-menu-icon-style">.bigrow .big{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;min-height:66px}.kai-menu-icon{width:24px;height:24px;flex:none;pointer-events:none}.bigrow .big.alt .kai-menu-icon{color:#96753a}.bigrow .big.bad .kai-menu-icon{color:inherit}.bigrow.tools .big{min-height:68px}@media(max-width:360px){.kai-menu-icon{width:21px;height:21px}.bigrow .big{gap:4px}}</style>
+</head><body>
+<script>if(location.hostname !== "kaiun-preview.emikurekura.workers.dev"){document.addEventListener("DOMContentLoaded",()=>{document.body.replaceChildren(document.createTextNode("検証専用ファイルです。本番では使用できません。"));});}</script>
+<div style="background:#765b30;color:white;text-align:center;padding:8px;font-size:13px">検証専用・認証／決済なし・本番反映禁止</div>
 
 <title>THE開運</title>
 <link rel="icon" type="image/png" href="icon-192.png">
@@ -271,21 +275,42 @@ body{margin:0;background-image:none;padding:16px 14px 40px;line-height:1.8}
 .panel,.cal,.dial-wrap,.koyomi,.lockbox,.hero,.guide,.find,.tool{border-radius:12px;box-shadow:0 4px 18px #62491e09}.panel,.lockbox,.hero{padding:18px}.lockbox{border:1px solid var(--line)}
 .big,.buy,.tool .act,.big.alt,.big.bad,input,select,.unlock button,.purp button{border-radius:9px}.buy{line-height:1.5;padding:13px 10px;white-space:normal}.buy2{line-height:1.5}.bigrow.tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.bigrow.tools .big{width:100%;min-height:54px;background-color:var(--surface);border:1px solid var(--line);font-size:14px}.bigrow:not(.tools) .big{min-width:0;font-size:14px}.tabs{border-radius:9px;overflow:hidden}.gate ul{line-height:1.85}.unlock input{min-width:0}h2{padding-bottom:8px}#legalLink{font-size:12px}
 
+
+/* Gold preview refinement — presentation only */
+:root{--bg:#F8F4EB;--surface:#FFFEFA;--ink:#37312B;--line:#E4D8C2;--accent:#806638;--gold:linear-gradient(135deg,#96763D,#76592C)}
+.fuji-cover{height:clamp(210px,64vw,350px);object-position:center 39%}
+.brand-copy{padding:17px 12px 19px}.brand-copy .tagline{font-size:clamp(19px,5.4vw,25px)}
+.hero{border:1px solid #B69A58;border-left:4px solid #B69A58;margin-bottom:0;background:linear-gradient(150deg,#fffefa,#faf4e7)}
+.hero.now{border:1px solid #D7C8A7;border-left:4px solid var(--lv-great)}
+.hero .hm{font-size:clamp(18px,5vw,23px)}.hero .hl{line-height:1.9}
+.guide{background:var(--surface);padding:16px;margin-bottom:0}.guide h3{font-family:var(--f-display);color:var(--accent)}
+.bigrow .big{font-size:clamp(12px,3.5vw,16px);letter-spacing:0}.bigrow.tools .big{font-size:14px}
+.wrap{gap:14px}.wrap>header{border-radius:16px}.brand-top{padding:12px 16px}
+
+/* Preview: celestial compass and daily cards */
+:root{--bg:#F5F1E8;--surface:#FFFEFA;--ink:#403C32;--line:#E7DDCA;--accent:#806638}
+.dial-wrap{border-radius:20px;padding:14px;box-shadow:0 6px 22px #403c3210}
+.dial-wrap>svg{background:radial-gradient(circle at 50% 45%,#34405a,#111b32 75%);border:1px solid #b39a60;border-radius:50%;padding:5px;box-shadow:0 5px 18px #17223b30}
+.dial-wrap .sec{stroke:#b39a60;stroke-width:1.1}.dial-wrap .sec.lv-great{fill:#d9bd79;stroke:#fff0bd;stroke-width:2.5}.dial-wrap .tx-great{fill:#302617}.dial-wrap .sec.lv-none{fill:#38445a}.dial-wrap .tx-none{fill:#fff}.dial-wrap .sec.pu{stroke:#fff;stroke-width:4}.dial-wrap .dial-hub{fill:#17233b;stroke:#d9bd79}.dial-wrap .dial-home,.dial-wrap .dial-n,.dial-wrap .dial-nen{fill:#f5dfaa}.dial-wrap .dial-nen-bg{stroke:#fff}.dial-wrap .lv-legend .g{background:#d9bd79!important}
+.slotbar{padding:8px 0;gap:6px}.slotbar button{border-radius:10px;min-height:48px;padding:6px 10px}.tlist{border-radius:14px;background:#f5f1e8;padding:12px}.trow{padding:8px 0;border-bottom:1px solid #e7ddca}.tt.nowc{outline:2px solid #b39a60;outline-offset:1px}
+.cal{border-radius:18px;background:#fffefa;padding:12px}.calg{gap:4px}.calg button.cd{border-radius:9px;min-height:62px}.calg button.cd.has{background:#304b40}.calg button.cd.has2{background:#e7ddca;color:#403c32}.calg button.cd.today{border:2px solid #b39a60}.cal h3 button{border-radius:50%}
+.daily-cards{background:#fffefa;border:1px solid #e7ddca;border-radius:18px;padding:16px}.daily-cards h2{color:#806638}.daily-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px}.daily-card{border:1px solid #e7ddca;background:#f8f5ed;border-radius:12px;padding:12px;min-width:0}.daily-card svg{width:23px;height:23px;color:#806638;display:block;margin-bottom:6px}.daily-card b{font-size:14px}.daily-card p{font-size:12px;line-height:1.65;margin-top:4px}.daily-note{font-size:11px;color:#6e6354;margin-top:10px}.hero{background:linear-gradient(145deg,#fffefa,#e7ddca);border-radius:18px}.hero .hh{color:#806638}
 </style>
 
 <div class="wrap">
   <header>
     <div class="brand-top"><img src="icon-192.png" alt="" width="36" height="36"><h1>THE開運</h1></div>
-    <img class="fuji-cover" src="fuji-sunrise.jpg" alt="朝日が昇る富士山" width="473" height="1024">
+    <img class="fuji-cover" src="fuji-sunrise.jpg" alt="朝日が昇る富士山" width="864" height="1152">
     <div class="brand-copy"><p class="eyebrow">QIMEN DUNJIA</p><p class="tagline">方位と時間を、味方に。</p>
     <p style="margin:2px 0 0;font-size:13px;opacity:.85">奇門遁甲で、今日の大吉の方位と時間が分かる</p></div>
   </header>
 
   <div id="gate"></div>
   <div id="hero" aria-live="polite"></div>
+<section class="daily-cards"><h2>今日の開運アドバイス</h2><div class="daily-grid"><div class="daily-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18v13H3z M8 7V4h8v3 M3 12h18"/></svg><b>仕事運</b><p>今日の予定を整理し、優先順位を決める。</p></div><div class="daily-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18v14H3z M3 10h18 M15 15h3"/></svg><b>金運</b><p>買い物の前に、必要なものを見直す。</p></div><div class="daily-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M12 20 4 12C-1 5 8 1 12 8c4-7 13-3 8 4z"/></svg><b>恋愛運</b><p>身近な人に感謝の言葉を伝える。</p></div><div class="daily-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h5l3-7 3 14 3-7h4"/></svg><b>健康運</b><p>無理のない範囲で休息を取る。</p></div></div><p class="daily-note">日々の暮らしのヒントです。個別の占い結果は既存の四柱推命・目的別方位をご覧ください。</p></section>
   <div id="guideBox"></div>
-  <div class="bigrow"><button type="button" class="big" id="todayBtn">今日の大吉</button><button type="button" class="big alt" id="tmrBtn">明日の大吉</button><button type="button" class="big bad" id="badBtn">凶方位</button></div>
-  <div class="bigrow tools"><button type="button" class="big alt" id="findBtn">日取り検索</button><button type="button" class="big alt" id="calBtn">カレンダー</button><button type="button" class="big alt" id="meBtn">自分の占い</button><button type="button" class="big alt" id="shiBtn">四柱推命</button><button type="button" class="big alt" id="consultBtn">悩み相談</button><button type="button" class="big alt" id="remBtn">通知</button><button type="button" class="big alt" id="logBtn">記録</button><button type="button" class="big alt" id="guideBtn">使い方</button></div>
+  <div class="bigrow"><button type="button" class="big" id="todayBtn"><svg class="kai-menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg>今日の大吉</button><button type="button" class="big alt" id="tmrBtn"><svg class="kai-menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 17h18M5 13h14M8 13a4 4 0 0 1 8 0M12 3v3M4 7l2 2m12 0 2-2"/></svg>明日の大吉</button><button type="button" class="big bad" id="badBtn"><svg class="kai-menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 2 21h20L12 3Z M12 9v5m0 3v1"/></svg>凶方位</button></div>
+  <div class="bigrow tools"><button type="button" class="big alt" id="findBtn"><svg class="kai-menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg>日取り検索</button><button type="button" class="big alt" id="calBtn"><svg class="kai-menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-13 5h2m4 0h2"/></svg>カレンダー</button><button type="button" class="big alt" id="meBtn"><svg class="kai-menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg>自分の占い</button><button type="button" class="big alt" id="shiBtn"><svg class="kai-menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 2 2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5Z"/></svg>四柱推命</button><button type="button" class="big alt" id="consultBtn"><svg class="kai-menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 11a8 8 0 0 1-8 8H5l2-4a8 8 0 1 1 14-4Z M9 11h.1m4 0h.1m4 0h.1"/></svg>悩み相談</button><button type="button" class="big alt" id="remBtn"><svg class="kai-menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 17h14l-2-3V9a5 5 0 0 0-10 0v5l-2 3Zm5 3h4"/></svg>通知</button><button type="button" class="big alt" id="logBtn"><svg class="kai-menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6m-6 4h6m-6 4h4"/></svg>記録</button><button type="button" class="big alt" id="guideBtn"><svg class="kai-menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6C9 3 5 3 2 4v15c4-1 7 0 10 2 3-2 6-3 10-2V4c-3-1-7-1-10 2Zm0 0v15"/></svg>使い方</button></div>
   <div class="purp" id="purp" role="group" aria-label="欲しい運">
     <span class="purp-q">何の運が欲しい？</span>
     <button type="button" data-pu="money" aria-pressed="false">お金</button>
@@ -1193,8 +1218,8 @@ let LASTSCAN = null, DAILY_HTML = '';
 // API_BASE に、有料機能のサーバー（Cloudflare Worker）のアドレスを入れると、地域の補正と生年月日が有料になります。
 // 空のままなら、すべて無料で使えます。
 // 確認用：URL の末尾に ?free=1 を付けると、無料の人が見る画面になります。
-const API_BASE = 'https://bold-term-89ba.emikurekura.workers.dev';   // Worker のアドレス（例：'https://bold-term-89ba.あなた.workers.dev'）
-const LOCK_ON = !!API_BASE;
+const API_BASE = '';   // Worker のアドレス（例：'https://bold-term-89ba.あなた.workers.dev'）
+const LOCK_ON = location.hostname !== 'kaiun-preview.emikurekura.workers.dev';
 let LICENSE = '';
 try { LICENSE = localStorage.getItem('qm-license') || ''; } catch (err) {}
 let PREM_STATE = '', PREM_MSG = '';   // '' / 'loading' / 'error'
@@ -1236,6 +1261,7 @@ async function verifyLicense(){
   VERIFYING = false;
 }
 async function api_post(path, body){
+  if (!API_BASE) return {status: 503, j: {error: "preview_only"}};
   const r = await fetch(API_BASE + path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
   let j = {}; try { j = await r.json(); } catch (err) {}
   return { status: r.status, j };
